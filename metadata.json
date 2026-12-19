@@ -1,0 +1,6 @@
+{
+  "name": "SK Internet",
+  "description": "Live mobile data and Wi-Fi monitor with numeric-only notification, per-app usage tracker, background data firewall, VPN manager, data plan tracker, and speed test.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
